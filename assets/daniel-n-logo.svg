@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 68" role="img" aria-labelledby="title">
+  <title id="title">Daniel N Plumbing Service</title>
+  <g fill="none" stroke="#ff572a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 56h14V24h18c10 0 15 5 15 14v7c0 8-5 13-14 13H27" stroke-width="5"/>
+    <path d="M17 56h-9M39 17v7M45 11v13" stroke-width="5"/>
+    <rect x="29" y="32" width="15" height="12" rx="2.5" stroke-width="3.5"/>
+  </g>
+  <text x="72" y="38" fill="#202a36" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="-1.2">DANIEL N</text>
+  <text x="74" y="59" fill="#202a36" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="6">PLUMBING SERVICE</text>
+</svg>
