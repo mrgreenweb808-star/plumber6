@@ -1,4 +1,4 @@
-# Cypress Plumbing Services — plumbing website demo
+# Sadjeri Trading Enterprise ? business website
 
 Open `index.html` directly in your browser, or use your editor's Live Server extension. There are no dependencies or build steps.
 
@@ -11,7 +11,7 @@ All site files and downloaded stock photos are in this folder. The site uses Goo
 - Hero and service photography: `assets/`.
 - Mobile navigation and form behavior: `script.js`.
 
-Business details supplied by the user: Cypress Plumbing Services; building firm; 054 618 2307 (+233 54 618 2307); Google rating 5.0 from 1 review. The pasted opening status was "Open - Closes 5 am Thu". This is a time-dependent snapshot, not a weekly schedule; the site asks visitors to call to confirm hours. No address, service area or service list was supplied. Previous business details and its service catalogue have been removed. The six cards are clearly identified as enquiry topics, not confirmed services. The Google link is a business-name search, not a verified listing. The form remains demo-only and does not send or store requests. Call links use the supplied business number.
+Business details supplied by the user: Sadjeri Trading Enterprise; 1st Mensah Wood Street, Accra; 055 253 3713 (+233 55 253 3713); Google rating 4.9 from 8 reviews. Four supplied written reviews are displayed with reviewer profile links. The other four reviewers had no written comments supplied, so no quotes were created for them. Larbijay Plumbing is a different business; its service catalogue, phone number, rating, and branding have been replaced. Enquiry topics are not a confirmed service catalogue. No weekly opening schedule was supplied; visitors should call to confirm availability. The map link uses the supplied listing identifier. The form remains demo-only and does not send or store requests. The isolated Sure Tech text in the paste was not used; the explicit business name at the end was Sadjeri Trading Enterprise.
 
 ## Design and photo sources
 
@@ -28,4 +28,4 @@ Stock images are downloaded from Pexels. License: https://www.pexels.com/license
 | `assets/faucet.jpg` | https://www.pexels.com/photo/10961064/ |
 | `assets/repair.jpg` | https://www.pexels.com/photo/a-person-holding-brown-doorknob-7220892/ — cottonbro studio; unused alternate |
 
-Icons are inline SVG, so no icon library is required. Fictional testimonials have been replaced by a feedback invitation. The supplied aggregate rating is displayed without invented testimonials.
+Icons are inline SVG, so no icon library is required. Previous business testimonials have been removed. The supplied aggregate rating is displayed without invented testimonials.
