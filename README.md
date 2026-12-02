@@ -1,4 +1,4 @@
-# Sadjeri Trading Enterprise ? business website
+# Larbijay Plumbing ? plumbing website
 
 Open `index.html` directly in your browser, or use your editor's Live Server extension. There are no dependencies or build steps.
 
@@ -11,7 +11,7 @@ All site files and downloaded stock photos are in this folder. The site uses Goo
 - Hero and service photography: `assets/`.
 - Mobile navigation and form behavior: `script.js`.
 
-Business details supplied by the user: Sadjeri Trading Enterprise; 1st Mensah Wood Street, Accra; 055 253 3713 (+233 55 253 3713); Google rating 4.9 from 8 reviews. Four supplied written reviews are displayed with reviewer profile links. The other four reviewers had no written comments supplied, so no quotes were created for them. Larbijay Plumbing is a different business; its service catalogue, phone number, rating, and branding have been replaced. Enquiry topics are not a confirmed service catalogue. No weekly opening schedule was supplied; visitors should call to confirm availability. The map link uses the supplied listing identifier. The form remains demo-only and does not send or store requests. The isolated Sure Tech text in the paste was not used; the explicit business name at the end was Sadjeri Trading Enterprise.
+Business details supplied by the user and screenshot: Larbijay Plumbing; plumber; 055 957 6435 (+233 55 957 6435); open 24 hours; mobile service in Madina, Weija, Kasoa, Lapaz, Kwabenya and Accra. The supplied plumbing services are listed in the catalogue and form dropdown. No street address, rating, or reviews were supplied for this update; previous company details and reviews were removed. The map link is a business-name search rather than a verified listing. The form remains demo-only and does not send or store requests.
 
 ## Design and photo sources
 
@@ -28,4 +28,4 @@ Stock images are downloaded from Pexels. License: https://www.pexels.com/license
 | `assets/faucet.jpg` | https://www.pexels.com/photo/10961064/ |
 | `assets/repair.jpg` | https://www.pexels.com/photo/a-person-holding-brown-doorknob-7220892/ — cottonbro studio; unused alternate |
 
-Icons are inline SVG, so no icon library is required. Previous business testimonials have been removed. The supplied aggregate rating is displayed without invented testimonials.
+Icons are inline SVG, so no icon library is required. Previous business testimonials have been removed. No customer rating or testimonials are displayed.
